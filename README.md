@@ -150,3 +150,7 @@ If Playwright asks for a browser, run `npx playwright install chromium`.
 - Controls: keyboard, mouse, touch. Single player. Portrait or landscape.
 
 Drop `index.html` on any static host, or open it from disk. No install step.
+
+## Cover art
+
+`media/cover.webp` is the catalogue cover (1586 × 992, title baked in). `media/cover.svg` is its editable source, drawn in code with no third-party art or fonts embedded. The manifest points at `/media/rokumon-merge/cover.webp`, so hub intake copies the file to `public/media/rokumon-merge/` in the hub repository. Not yet approved as final art.
