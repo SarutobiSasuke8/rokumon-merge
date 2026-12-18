@@ -19,7 +19,7 @@
 - [ ] Tile art pass so every rank reads at a glance (Bloom vs Rokumon crest, Tanto vs Wakizashi, Katana vs Rokumon gold)
 - [ ] Sound pass: richer forge sounds that still respect mute
 - [ ] Check Safari and Firefox with the smoke test (Playwright WebKit and Firefox)
-- [ ] Screenshots, cover and logo for the hub listing
+- [ ] Screenshots, cover and logo for the hub listing (first cover added 18 December in `media/`; screenshots and logo still open)
 - [ ] Decide whether the README and manifest should keep naming "2048"
 
 ## Later
